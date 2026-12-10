@@ -1,1 +1,10 @@
-
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.rahataliattari.universalpos",
+    "sha256_cert_fingerprints": [
+      "D6:2C:94:AC:9A:3C:90:37:FC:CF:56:5C:46:B8:78:1F:65:F7:DC:CA:83:88:8B:E5:04:77:2B:89:63:8F:43:C0"
+    ]
+  }
+}]
