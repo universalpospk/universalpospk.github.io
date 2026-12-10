@@ -1,10 +1,15 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "com.rahataliattari.universalpos",
-    "sha256_cert_fingerprints": [
-      "D6:2C:94:AC:9A:3C:90:37:FC:CF:56:5C:46:B8:78:1F:65:F7:DC:CA:83:88:8B:E5:04:77:2B:89:63:8F:43:C0"
-    ]
+
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.rahataliattari.universalpos",
+      "sha256_cert_fingerprints": [
+        "20:91:0E:E8:62:7C:7D:6D:E5:2A:7E:D0:8D:D4:0A:61:8D:43:3C:4F:A4:0F:3B:FF:02:C5:44:67:88:DA:8E:20"
+      ]
+    }
   }
-}]
+]
